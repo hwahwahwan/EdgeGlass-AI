@@ -4,7 +4,9 @@
 손 검출부터 제스처 판별, 커서 보정까지 모두 안경에 달린 K230D-Zero 보드에서 처리합니다. 외부 서버로 영상을 보내지 않습니다.
 
 <p align="center">
-  <img src="assets/prototype.jpg" width="100%" alt="카메라, K230D-Zero 보드, OLED를 안경에 장착한 EdgeGlass-AI 시제품">
+  <img src="assets/hardware.jpg" width="100%" alt="EdgeGlass-AI 부품 구성과 연결을 나타낸 개념도">
+  <br>
+  <sub>부품 구성과 연결을 나타낸 개념도</sub>
 </p>
 
 ## 주요 기능
@@ -48,12 +50,6 @@ flowchart LR
 손 검출과 관절 추론에는 CanMV K230 펌웨어에 들어 있는 예제 모델 `hand_det.kmodel`과 `handkp_det.kmodel`을 사용하며, 보드의 KPU에서 실행합니다. 이 프로젝트에서는 모델의 출력을 마우스 조작으로 바꾸는 제스처 판별과 커서 제어를 구현했습니다.
 
 ## 하드웨어
-
-<p align="center">
-  <img src="assets/hardware.jpg" width="100%" alt="EdgeGlass-AI 부품 구성과 연결을 나타낸 개념도">
-  <br>
-  <sub>부품 구성과 연결을 나타낸 개념도</sub>
-</p>
 
 | 부품 | 역할 |
 |---|---|
